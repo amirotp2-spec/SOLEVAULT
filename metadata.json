@@ -1,0 +1,6 @@
+{
+  "name": "SOLEVAULT",
+  "description": "Independent luxury footwear boutique featuring curated silhouettes, catalog filtering, product details, wishlist, and demo checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

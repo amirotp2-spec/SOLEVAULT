@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail — SOLEVAULT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="40c74d5a8310cbff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cobalt-accent': '#1A4BFF',
+        'light-primary': '#0035D0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A4BFF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4858AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE1FF',
+        'light-on-secondary-container': '#142779',
+        'light-tertiary': '#8F2300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBD1',
+        'light-on-tertiary-container': '#601400',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#EAE6DF',
+        'light-on-surface-variant': '#474743',
+        'light-outline': '#787773',
+        'light-outline-variant': '#D8D4CC',
+        'light-inverse-surface': '#1C1C19',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#BAC3FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BAC3FF',
+        'dark-on-primary': '#00218D',
+        'dark-primary-container': '#1A4BFF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BAC3FF',
+        'dark-on-secondary': '#142779',
+        'dark-secondary-container': '#2F3F91',
+        'dark-on-secondary-container': '#DEE1FF',
+        'dark-tertiary': '#FFB5A0',
+        'dark-on-tertiary': '#601400',
+        'dark-tertiary-container': '#872100',
+        'dark-on-tertiary-container': '#FFD7CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#31302D',
+        'dark-on-surface-variant': '#C8C6C2',
+        'dark-outline': '#92918C',
+        'dark-outline-variant': '#474743',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#0D45FA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased pb-24 lg:pb-0">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Slim Announcement Bar -->
+    <div class="bg-light-inverse-surface text-light-inverse-on-surface px-4 py-2 text-center border-b border-light-outline-variant">
+      <p class="font-mono text-mono-sm tracking-wide" data-design-text-token="mono-sm">
+        COMPLIMENTARY EXPRESS SHIPPING ON ORDERS OVER $250 · EU SIZING 37–46
+      </p>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6 lg:gap-10">
+          <a href="../home/Home.html" class="font-headline text-headline-sm tracking-tight text-light-on-surface rounded-sm px-1" data-design-text-token="headline-sm">SOLEVAULT</a>
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+            <a href="../shop/Shop.html" class="min-h-[44px] inline-flex items-center font-label text-label-lg text-light-on-surface hover:text-light-primary rounded-sm px-1">Shop</a>
+            <a href="../home/Home.html#collections" class="min-h-[44px] inline-flex items-center font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface rounded-sm px-1">Collections</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="open-search-btn" type="button" aria-label="Open search" class="inline-flex items-center justify-center min-w-[44px] min-h-[44px] px-3 rounded-md border border-transparent hover:border-light-outline-variant text-light-on-surface gap-2">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+            <span class="hidden sm:inline font-label text-label-md">Search</span>
+          </button>
+          <a href="../wishlist/Wishlist.html" aria-label="Wishlist" class="inline-flex items-center justify-center min-w-[44px] min-h-[44px] px-3 rounded-md border border-transparent hover:border-light-outline-variant text-light-on-surface gap-1.5">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span id="header-wishlist-count" class="font-mono text-mono-sm tabular-nums text-light-on-surface-variant">0</span>
+          </a>
+          <button id="open-cart-btn" type="button" aria-label="Open shopping bag" class="inline-flex items-center justify-center gap-2 min-w-[44px] min-h-[44px] px-4 rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span class="hidden sm:inline">Cart</span>
+            <span id="header-cart-count" class="font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1360px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 font-mono text-mono-sm text-light-on-surface-variant">
+        <a href="../shop/Shop.html" class="inline-flex items-center gap-1 min-h-[44px] hover:text-light-on-surface underline underline-offset-4">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Shop</span>
+        </a>
+        <span aria-hidden="true">/</span>
+        <span id="pdp-breadcrumb-cat">Sneakers</span>
+        <span aria-hidden="true">/</span>
+        <span id="pdp-breadcrumb-id" class="text-light-on-surface">SV-001</span>
+      </nav>
+
+      <!-- Main Product Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <!-- Gallery -->
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <div class="relative rounded-md border border-light-outline-variant bg-light-surface-container-low overflow-hidden aspect-square">
+            <img id="pdp-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAbjL0Tnu6gwSQYzsgtV1dJ6yiEDiwhlPn1ig_a-zW12_pt9Hjj5-y_Qzuue8a1exXO4j820ETWy8wvPrli0zmE8IslVMBEu4BXNul7SPTBsLm9_rc3-rVoqy0LfpxGeeKy7UOAOFYqhmhgBTYjAr2oeltTETrJrjeOzlaxJgJc8DQWfpxAUkhNrsZpWgmcyeRGJqQF5ofEj7rChy937Ij9cce6VgHEpPiFZL_r6YXFweKK7gGVoQBP9qc" alt="Vectra Low 01" class="w-full h-full object-cover transition-transform duration-surface-enter origin-center" data-stitch-original-src="29c88e1e67e0cb47===../../images/shoe_vectra_side.jpg">
+            <button id="zoom-toggle-btn" type="button" aria-pressed="false" aria-label="Toggle product image zoom" class="absolute bottom-4 right-4 inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-md border border-light-outline-variant bg-light-surface/95 text-light-on-surface font-label text-label-md hover:border-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">zoom_in</span>
+              <span id="zoom-label">Zoom</span>
+            </button>
+          </div>
+          <div id="pdp-thumbnails" class="grid grid-cols-3 gap-3"></div>
+        </div>
+
+        <!-- Product Details & Purchase Controls -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="flex flex-col gap-2 border-b border-light-outline-variant pb-5">
+            <div class="flex items-center justify-between gap-2">
+              <span id="pdp-meta" class="font-mono text-mono-sm text-light-primary uppercase" data-design-text-token="mono-sm">ATELIER KOVA · SV-001</span>
+              <button id="pdp-fav-btn" type="button" aria-label="Save to wishlist" aria-pressed="false" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-md border border-light-outline-variant hover:border-light-on-surface">
+                <span id="pdp-fav-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+            <h1 id="pdp-title" class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">Vectra Low 01</h1>
+            <p id="pdp-price" class="font-mono text-headline-md text-light-on-surface tabular-nums mt-1" data-design-text-token="headline-md">$295</p>
+            <p id="pdp-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty mt-2" data-design-text-token="body-md">
+              Hand-lasted low-top court silhouette crafted from Italian full-grain calfskin with a sculpted Vibram cupsole and signature electric cobalt heel tab.
+            </p>
+          </div>
+
+          <!-- Color Swatches -->
+          <div class="flex flex-col gap-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-on-surface uppercase">Colorway</span>
+              <span id="pdp-selected-color" class="font-body text-body-sm text-light-on-surface-variant">Chalk Ivory</span>
+            </div>
+            <div id="pdp-swatches" class="flex flex-wrap items-center gap-3"></div>
+          </div>
+
+          <!-- EU Size Selector -->
+          <div class="flex flex-col gap-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-on-surface uppercase">Select EU Size</span>
+              <button id="open-size-guide" type="button" class="min-h-[44px] inline-flex items-center gap-1 font-label text-label-md text-light-primary underline underline-offset-4">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">straighten</span>
+                <span>Size Guide</span>
+              </button>
+            </div>
+            <div id="pdp-sizes" class="grid grid-cols-5 gap-2"></div>
+            <p id="pdp-size-status" class="font-body text-body-sm text-light-on-surface-variant" role="status">
+              Disabled sizes are currently out of stock. Select an available EU size to add to bag.
+            </p>
+          </div>
+
+          <!-- Add to Bag -->
+          <div class="flex flex-col gap-2">
+            <button id="add-to-bag-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-6 py-3.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary-container">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+              <span id="add-to-bag-label" data-design-text-token="label-lg">Add to Bag</span>
+            </button>
+            <p id="pdp-error-msg" class="hidden font-body text-body-sm text-light-error" role="alert">Please select an available EU size before adding to your bag.</p>
+          </div>
+
+          <!-- Materials, Care, Delivery -->
+          <div class="border-t border-light-outline-variant divide-y divide-light-outline-variant">
+            <details open class="py-4 group">
+              <summary class="flex items-center justify-between cursor-pointer font-label text-label-lg text-light-on-surface list-none min-h-[44px]">
+                <span>Materials &amp; Construction</span>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">expand_more</span>
+              </summary>
+              <p id="pdp-materials" class="font-body text-body-md text-light-on-surface-variant pt-2"></p>
+            </details>
+            <details class="py-4 group">
+              <summary class="flex items-center justify-between cursor-pointer font-label text-label-lg text-light-on-surface list-none min-h-[44px]">
+                <span>Care Instructions</span>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-2">
+                Wipe clean with a damp cloth. Condition full-grain leather seasonally with neutral balm; brush suede gently with a soft crepe brush. Store with cedar shoe trees away from direct heat.
+              </p>
+            </details>
+            <details class="py-4 group">
+              <summary class="flex items-center justify-between cursor-pointer font-label text-label-lg text-light-on-surface list-none min-h-[44px]">
+                <span>Delivery &amp; Returns</span>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-2">
+                Complimentary express courier shipping on orders over $250 ($18 flat rate under $250). Unworn pairs may be returned within 30 days in original packaging.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Products -->
+      <section class="mt-16 pt-12 border-t border-light-outline-variant">
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface mb-6">Related Silhouettes</h2>
+        <div id="related-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 items-stretch"></div>
+      </section>
+    </main>
+
+    <!-- Sticky Mobile Purchase Bar -->
+    <div class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface border-t border-light-outline-variant px-4 py-3 flex items-center justify-between gap-3">
+      <div class="min-w-0">
+        <p id="mobile-bar-title" class="font-headline text-title-md text-light-on-surface truncate">Vectra Low 01</p>
+        <p id="mobile-bar-price" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">$295</p>
+      </div>
+      <button id="mobile-add-btn" type="button" class="min-h-[44px] px-5 rounded-md bg-light-primary text-light-on-primary font-label text-label-md shrink-0">
+        Add to Bag
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low mt-12">
+      <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="font-headline text-headline-sm text-light-on-surface">SOLEVAULT</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs">Independent luxury footwear boutique.</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-mono-sm text-light-on-surface uppercase">Catalog</span>
+          <a href="../shop/Shop.html?category=Sneakers" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface py-1">Sneakers</a>
+          <a href="../shop/Shop.html?category=Running" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface py-1">Running</a>
+          <a href="../shop/Shop.html?category=Boots" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface py-1">Boots</a>
+          <a href="../shop/Shop.html?category=Casual" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface py-1">Casual</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-mono-sm text-light-on-surface uppercase">Client Support</span>
+          <a href="../shop/Shop.html" class="font-body text-body-sm text-light-on-surface-variant py-1">Shipping &amp; Delivery</a>
+          <a href="../wishlist/Wishlist.html" class="font-body text-body-sm text-light-on-surface-variant py-1">Saved Wishlist</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-mono text-mono-sm text-light-on-surface uppercase">Policies</span>
+          <a href="#privacy" class="font-body text-body-sm text-light-on-surface-variant py-1">Privacy Policy</a>
+          <a href="#terms" class="font-body text-body-sm text-light-on-surface-variant py-1">Terms of Sale</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <dialog id="size-guide-dialog" aria-labelledby="size-guide-title" class="m-auto w-[calc(100%-2rem)] max-w-lg rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface p-0 backdrop:bg-light-scrim/50">
+    <div class="p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-3">
+        <h2 id="size-guide-title" class="font-headline text-headline-sm">EU Footwear Size Guide</h2>
+        <button id="close-size-guide" type="button" aria-label="Close size guide" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-md border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <table class="w-full text-left font-mono text-mono-sm tabular-nums">
+        <thead>
+          <tr class="border-b border-light-outline-variant text-light-on-surface-variant">
+            <th class="py-2">EU</th><th class="py-2">US Men</th><th class="py-2">US Women</th><th class="py-2">Foot (cm)</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-light-outline-variant">
+          <tr><td class="py-2">38</td><td class="py-2">5.5</td><td class="py-2">7.0</td><td class="py-2">24.1</td></tr>
+          <tr><td class="py-2">39</td><td class="py-2">6.5</td><td class="py-2">8.0</td><td class="py-2">24.8</td></tr>
+          <tr><td class="py-2">40</td><td class="py-2">7.5</td><td class="py-2">9.0</td><td class="py-2">25.4</td></tr>
+          <tr><td class="py-2">41</td><td class="py-2">8.0</td><td class="py-2">9.5</td><td class="py-2">26.0</td></tr>
+          <tr><td class="py-2">42</td><td class="py-2">9.0</td><td class="py-2">10.5</td><td class="py-2">26.7</td></tr>
+          <tr><td class="py-2">43</td><td class="py-2">10.0</td><td class="py-2">11.5</td><td class="py-2">27.3</td></tr>
+          <tr><td class="py-2">44</td><td class="py-2">11.0</td><td class="py-2">12.5</td><td class="py-2">28.0</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </dialog>
+
+  <!-- Search & Cart Dialogs -->
+  <dialog id="search-dialog" aria-labelledby="search-dialog-title" class="m-0 mx-auto mt-16 w-[calc(100%-2rem)] max-w-2xl rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface p-0 backdrop:bg-light-scrim/50">
+    <div class="p-4 sm:p-6 border-b border-light-outline-variant flex items-center gap-3">
+      <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">search</span>
+      <h2 id="search-dialog-title" class="sr-only">Search Footwear</h2>
+      <input id="search-input" type="search" placeholder="Search by model or category..." class="flex-1 min-h-[44px] bg-transparent border-0 font-body text-body-lg focus:outline-none focus:ring-0">
+      <button id="close-search-btn" type="button" aria-label="Close search" class="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-md border border-light-outline-variant"><span class="material-symbols-outlined text-[20px]">close</span></button>
+    </div>
+    <div id="search-results" class="max-h-[400px] overflow-y-auto p-4 flex flex-col gap-2"></div>
+  </dialog>
+
+  <dialog id="cart-drawer" aria-labelledby="cart-drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-md border-l border-light-outline-variant bg-light-surface text-light-on-surface p-0 backdrop:bg-light-scrim/50">
+    <div class="min-h-screen flex flex-col justify-between">
+      <header class="flex items-center justify-between px-6 py-4 border-b border-light-outline-variant">
+        <h2 id="cart-drawer-title" class="font-headline text-headline-sm">Shopping Bag</h2>
+        <button id="close-cart-btn" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-md border border-light-outline-variant"><span class="material-symbols-outlined text-[20px]">close</span></button>
+      </header>
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4"></div>
+      <footer id="cart-footer" class="border-t border-light-outline-variant p-6 bg-light-surface-container-low flex flex-col gap-4">
+        <div class="flex flex-col gap-2">
+          <div class="flex justify-between"><span class="text-body-md text-light-on-surface-variant">Subtotal</span><span id="cart-subtotal" class="font-mono text-mono-md tabular-nums">$0</span></div>
+          <div class="flex justify-between"><span class="text-body-md text-light-on-surface-variant">Express Shipping</span><span id="cart-shipping" class="font-mono text-mono-md tabular-nums">$18</span></div>
+          <div class="flex justify-between pt-2 border-t border-light-outline-variant"><span class="font-label text-label-lg">Estimated Total</span><span id="cart-total" class="font-mono text-mono-md tabular-nums">$0</span></div>
+        </div>
+        <a href="../checkout/Checkout.html" class="inline-flex items-center justify-center min-h-[44px] w-full px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">Proceed to Checkout</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="29c88e1e67e0cb47===../../images/shoe_vectra_side.jpg|||b74796d56fca79be===../../images/shoe_vectra_angle.jpg|||5e0d39813f91698e===../../images/hero_sneaker.jpg|||4667e52582eb693c===../../images/shoe_kinetix_run.jpg|||483fb17c2efdde67===../../images/shoe_kinetix_angle.jpg|||48ec753f0d904c55===../../images/shoe_cobalt_runner.jpg|||416e22bf717c27a4===../../images/shoe_monolith_boot.jpg|||e5024daa6e425354===../../images/shoe_monolith_angle.jpg|||416e22bf717c27a4===../../images/shoe_monolith_boot.jpg|||48ec753f0d904c55===../../images/shoe_cobalt_runner.jpg|||483fb17c2efdde67===../../images/shoe_kinetix_angle.jpg|||4667e52582eb693c===../../images/shoe_kinetix_run.jpg|||0661a1ecbfbfdb6a===../../images/shoe_solaris_casual.jpg|||b74796d56fca79be===../../images/shoe_vectra_angle.jpg|||29c88e1e67e0cb47===../../images/shoe_vectra_side.jpg">
+    (function () {
+      const CATALOG = [
+        { id: 'SV-001', brand: 'Atelier Kova', name: 'Vectra Low 01', category: 'Sneakers', price: 295, colors: [{ name: 'Chalk Ivory', hex: '#F3F0EB' }, { name: 'Electric Cobalt', hex: '#1A4BFF' }, { name: 'Charcoal', hex: '#1C1C19' }], img: 'https://lh3.googleusercontent.com/aida/ALJJyrAbjL0Tnu6gwSQYzsgtV1dJ6yiEDiwhlPn1ig_a-zW12_pt9Hjj5-y_Qzuue8a1exXO4j820ETWy8wvPrli0zmE8IslVMBEu4BXNul7SPTBsLm9_rc3-rVoqy0LfpxGeeKy7UOAOFYqhmhgBTYjAr2oeltTETrJrjeOzlaxJgJc8DQWfpxAUkhNrsZpWgmcyeRGJqQF5ofEj7rChy937Ij9cce6VgHEpPiFZL_r6YXFweKK7gGVoQBP9qc', imgAlt: 'https://lh3.googleusercontent.com/aida/ALJJyrAsZYNnced_Kud0Z08LEkT7ntjpOcNdDcV5L7tCuAAQ039cHMptvsEqwkiLvgI99YPsw_3w8i_eWLhf-Ldgji0aTO2XZbqtoc7oKyLg7Fe8y3e-288tnVpAgXQb_xZHVGVicebsLJa_hqW-wyMJ9scekOiUpYkeKUM82viPfpiUkQfymMVG8vzDes78iEFija0p2MNOojFdSwN3B6iA7lOaSnfCtSa4OdGtnkJ7Tk4s47QoeHm9YhW52ej3', imgThird: 'https://lh3.googleusercontent.com/aida/ALJJyrAEm7AaTHH8ZCDWUzCtv3yFagwtzSasc-5hTJCy4zCvesk8Q2RLSxoZWdz9wwced0y0hMcpkSJp1nBK2tGqvFA-aBUBrBnyRX-_HtruRJpmTDOKg_luk-fva8JDgepn4jvTuG7a0MpO8jW-gBIhqXiU4vDeWxPQfA75fY5pCM4wv_J7kvka1VibJMjzTR8jGy-hwjPbGmLpBp84kO_6jfCvLdpCURMAdBFBLWPOch6jjUbWD9Q', materials: 'Italian full-grain calfskin upper, breathable calf leather lining, custom Vibram cupsole.', sizes: { 37: 2, 38: 4, 39: 3, 40: 0, 41: 5, 42: 6, 43: 4, 44: 2, 45: 1, 46: 0 } },
+        { id: 'SV-002', brand: 'Tecton Lab', name: 'Kinetix Carbon Run', category: 'Running', price: 340, colors: [{ name: 'Slate', hex: '#474743' }, { name: 'Electric Cobalt', hex: '#1A4BFF' }], img: 'https://lh3.googleusercontent.com/aida/ALJJyrCVs9BcbGj8l53594ZOa6SbQWnguegsdRDLkfuodnVN-vgAXP1tMaKr3GdzbQDS3kjKfOzgSpBGF-vdIXkmoy8-DxjRsM8pNhv9O9jcZAGiC_j7YGPQlA02ennI6GhAYy_sNDMDdm4tEnpgZWanxuRhslO802XdlQ4zYHVB0Knnjtbfa6n1rxRLw-knbk2599DGNEjE1pCgizoK2rJ0SrbFEqhKwY98JhlNMDf0ARZU4MaR2iYKkMmuAA', imgAlt: 'https://lh3.googleusercontent.com/aida/ALJJyrDdmIcR7qqQhdHrPbAY_sx17E59r1LU08XgqB6xp7EpG0vw9R8nTW1MZLSuE6Yz3Rl9fbuEfJPb79Gv3wtpx4xU1GxvAEawyqHZl-wPcGrYwmeOeHmkZoGK6Cv857Ru-Y1N09exPsMLLPRWss57Dps2B49efWce7L9aIx361ptIFn00WaUnysglvM0xCZj4MDvFr0cGptSC_JzfEs5gnnuJRq3Hh8ReEPlCPiFtafLWDHoxrVy8EQ_Vifu2', imgThird: 'https://lh3.googleusercontent.com/aida/ALJJyrB9nKS2THtUJv93LXx1IiCxCM4WPBE0WL9K212_OuF4PaPBhMgri9aeUHPZriW4VRbjJ3tKhPSF0EMTl4BZgLKRHVuumMbhW-PraWAPoeTBZIrTtrUm4-Kk4DtUpOLH2Qjc7qHGs58ZXALKLvTdgGfyu6Zb2XtD11dG1YRHeK0v-8gqghcneJF2MW-wFc5Y4SQVAf3oxY4UPyZDV1og1rI9NYFbjs2M1896iRyJgLKJecCoYEW9gKHw5JMiHA', materials: 'Engineered ripstop mesh, slate suede overlays, dual-density EVA with carbon torsion plate.', sizes: { 37: 1, 38: 3, 39: 4, 40: 5, 41: 3, 42: 0, 43: 4, 44: 2, 45: 2, 46: 1 } },
+        { id: 'SV-003', brand: 'Norden Craft', name: 'Monolith Chelsea', category: 'Boots', price: 460, colors: [{ name: 'Charcoal', hex: '#1C1C19' }, { name: 'Espresso', hex: '#3B2B23' }], img: 'https://lh3.googleusercontent.com/aida/ALJJyrBBvGhWt7XxZmH2XjXWEpl4oacWkwptAlM6_nvPO-o86uJELQVDcg8b1vTDHDdfVP0Huw6jU28nMLe5nxixoAg5IQhjO9osjtgoG6bXjIvCS97nU3npWrphjhcZLsv3E6hVs3SMySeYwHmgh6xBrP2XauaiukY-JgDZTzbH3yGeR54CBmJtHGJrw3G6LJLcOPPRs1MFizITGSYWrgw3qVtAVpYmTlVM2momXZ7grgYS1OP16woTkSInTebE', imgAlt: 'https://lh3.googleusercontent.com/aida/ALJJyrCPToe3mVCY9DUUBAd_8sqQPf3voZ8yM8GNITymnFrN9eFCcay4F-gLgxEOQX-q-Mv9hBDglnWMoiYLtYCkn1haPyDZegW963CevDgCIivf0VkMAS6xLNhVS1k1Y1OufvPC6jzCo11iMhhc5f-jGqysNPKaO2xaB2VCQCTv0IJ1BNKgO8LYxAGxhy1evuE0Gwx6_K9xciaK7CQHxHv_LnPrjw1x4QnV0BTMsoRJiQddiZiNEHoGU99sc4xlWA', imgThird: 'https://lh3.googleusercontent.com/aida/ALJJyrBBvGhWt7XxZmH2XjXWEpl4oacWkwptAlM6_nvPO-o86uJELQVDcg8b1vTDHDdfVP0Huw6jU28nMLe5nxixoAg5IQhjO9osjtgoG6bXjIvCS97nU3npWrphjhcZLsv3E6hVs3SMySeYwHmgh6xBrP2XauaiukY-JgDZTzbH3yGeR54CBmJtHGJrw3G6LJLcOPPRs1MFizITGSYWrgw3qVtAVpYmTlVM2momXZ7grgYS1OP16woTkSInTebE', materials: 'Waxed calfskin leather, heavy-gauge elastic gore, lugged Vibram commando outsole.', sizes: { 37: 0, 38: 2, 39: 3, 40: 4, 41: 2, 42: 5, 43: 3, 44: 1, 45: 0, 46: 1 } },
+        { id: 'SV-004', brand: 'Vespera Studio', name: 'Cobalt Aero Runner', category: 'Running', price: 315, colors: [{ name: 'Electric Cobalt', hex: '#1A4BFF' }, { name: 'Chalk Ivory', hex: '#F3F0EB' }], img: 'https://lh3.googleusercontent.com/aida/ALJJyrB9nKS2THtUJv93LXx1IiCxCM4WPBE0WL9K212_OuF4PaPBhMgri9aeUHPZriW4VRbjJ3tKhPSF0EMTl4BZgLKRHVuumMbhW-PraWAPoeTBZIrTtrUm4-Kk4DtUpOLH2Qjc7qHGs58ZXALKLvTdgGfyu6Zb2XtD11dG1YRHeK0v-8gqghcneJF2MW-wFc5Y4SQVAf3oxY4UPyZDV1og1rI9NYFbjs2M1896iRyJgLKJecCoYEW9gKHw5JMiHA', imgAlt: 'https://lh3.googleusercontent.com/aida/ALJJyrDdmIcR7qqQhdHrPbAY_sx17E59r1LU08XgqB6xp7EpG0vw9R8nTW1MZLSuE6Yz3Rl9fbuEfJPb79Gv3wtpx4xU1GxvAEawyqHZl-wPcGrYwmeOeHmkZoGK6Cv857Ru-Y1N09exPsMLLPRWss57Dps2B49efWce7L9aIx361ptIFn00WaUnysglvM0xCZj4MDvFr0cGptSC_JzfEs5gnnuJRq3Hh8ReEPlCPiFtafLWDHoxrVy8EQ_Vifu2', imgThird: 'https://lh3.googleusercontent.com/aida/ALJJyrCVs9BcbGj8l53594ZOa6SbQWnguegsdRDLkfuodnVN-vgAXP1tMaKr3GdzbQDS3kjKfOzgSpBGF-vdIXkmoy8-DxjRsM8pNhv9O9jcZAGiC_j7YGPQlA02ennI6GhAYy_sNDMDdm4tEnpgZWanxuRhslO802XdlQ4zYHVB0Knnjtbfa6n1rxRLw-knbk2599DGNEjE1pCgizoK2rJ0SrbFEqhKwY98JhlNMDf0ARZU4MaR2iYKkMmuAA', materials: 'Water-repellent suede, ripstop nylon, Pebax nitrogen-infused midsole.', sizes: { 37: 2, 38: 2, 39: 5, 40: 4, 41: 0, 42: 4, 43: 3, 44: 2, 45: 1, 46: 1 } },
+        { id: 'SV-005', brand: 'Vespera Studio', name: 'Solaris Court Suede', category: 'Casual', price: 245, colors: [{ name: 'Warm Sand', hex: '#D8CDB8' }, { name: 'Chalk Ivory', hex: '#F3F0EB' }], img: 'https://lh3.googleusercontent.com/aida/ALJJyrCE-ztHHZTEmR3GuGfZHMQ-dilGPJchqrsTnCCkaq-RiuVR9Joy4xDS5mzmHzVZjQgg3KrMl2CRArDymTDD6UY0xGf4DP1eJoFjDLF_90CR1LXJcNaycUE6139YTiQldE_btkvJWun2fIuRPzjV05FVutYw-uCy2BsC0qjlN5De5u8gR80eZBtGiwueLHuzZL0sPYBeVyHYWsUCMHCHQ230YogXJYwiGD4Z-G5l_Jhio1P_iyUWs1KqCpHhl8w', imgAlt: 'https://lh3.googleusercontent.com/aida/ALJJyrAsZYNnced_Kud0Z08LEkT7ntjpOcNdDcV5L7tCuAAQ039cHMptvsEqwkiLvgI99YPsw_3w8i_eWLhf-Ldgji0aTO2XZbqtoc7oKyLg7Fe8y3e-288tnVpAgXQb_xZHVGVicebsLJa_hqW-wyMJ9scekOiUpYkeKUM82viPfpiUkQfymMVG8vzDes78iEFija0p2MNOojFdSwN3B6iA7lOaSnfCtSa4OdGtnkJ7Tk4s47QoeHm9YhW52ej3', imgThird: 'https://lh3.googleusercontent.com/aida/ALJJyrAbjL0Tnu6gwSQYzsgtV1dJ6yiEDiwhlPn1ig_a-zW12_pt9Hjj5-y_Qzuue8a1exXO4j820ETWy8wvPrli0zmE8IslVMBEu4BXNul7SPTBsLm9_rc3-rVoqy0LfpxGeeKy7UOAOFYqhmhgBTYjAr2oeltTETrJrjeOzlaxJgJc8DQWfpxAUkhNrsZpWgmcyeRGJqQF5ofEj7rChy937Ij9cce6VgHEpPiFZL_r6YXFweKK7gGVoQBP9qc', materials: 'Reverse Tuscan suede, tonal hand-stitching, natural crepe-textured sole.', sizes: { 37: 3, 38: 4, 39: 2, 40: 3, 41: 4, 42: 2, 43: 0, 44: 2, 45: 1, 46: 0 } }
+      ];
+
+      function readStorage(k, f) { try { const r = window.localStorage.getItem(k); return r ? JSON.parse(r) : f; } catch (e) { return f; } }
+      function writeStorage(k, v) { try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+      let wishlist = readStorage('solevault_wishlist', ['SV-001', 'SV-004']);
+      let cart = readStorage('solevault_cart', [{ id: 'SV-001', color: 'Chalk Ivory', size: 42, qty: 1 }]);
+
+      const params = new URLSearchParams(window.location.search);
+      const productId = params.get('id') || 'SV-001';
+      const product = CATALOG.find(p => p.id === productId) || CATALOG[0];
+
+      let selectedColor = product.colors[0].name;
+      let selectedSize = null;
+      let zoomed = false;
+
+      document.getElementById('pdp-breadcrumb-cat').textContent = product.category;
+      document.getElementById('pdp-breadcrumb-id').textContent = product.id;
+      document.getElementById('pdp-meta').textContent = `${product.brand.toUpperCase()} · ${product.id}`;
+      document.getElementById('pdp-title').textContent = product.name;
+      document.getElementById('pdp-price').textContent = `$${product.price}`;
+      document.getElementById('pdp-materials').textContent = product.materials;
+      document.getElementById('mobile-bar-title').textContent = product.name;
+      document.getElementById('mobile-bar-price').textContent = `$${product.price}`;
+
+      const mainImg = document.getElementById('pdp-main-img');
+      mainImg.src = product.img;
+      mainImg.alt = product.name;
+
+      const thumbs = [product.img, product.imgAlt, product.imgThird];
+      const thumbsEl = document.getElementById('pdp-thumbnails');
+      thumbsEl.innerHTML = thumbs.map((src, idx) => `
+        <button type="button" data-thumb-src="${src}" aria-label="View angle ${idx + 1}" class="aspect-square rounded-md border ${idx === 0 ? 'border-light-primary ring-2 ring-light-primary-container' : 'border-light-outline-variant'} bg-light-surface-container-low overflow-hidden">
+          <img src="${src}" alt="${product.name} angle ${idx + 1}" class="w-full h-full object-cover">
+        </button>
+      `).join('');
+      thumbsEl.querySelectorAll('[data-thumb-src]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.getAttribute('data-thumb-src');
+          thumbsEl.querySelectorAll('button').forEach(b => b.className = 'aspect-square rounded-md border border-light-outline-variant bg-light-surface-container-low overflow-hidden');
+          btn.className = 'aspect-square rounded-md border border-light-primary ring-2 ring-light-primary-container bg-light-surface-container-low overflow-hidden';
+        });
+      });
+
+      document.getElementById('zoom-toggle-btn').addEventListener('click', (e) => {
+        zoomed = !zoomed;
+        e.currentTarget.setAttribute('aria-pressed', String(zoomed));
+        mainImg.style.transform = zoomed ? 'scale(1.65)' : 'scale(1)';
+        document.getElementById('zoom-label').textContent = zoomed ? 'Reset Zoom' : 'Zoom';
+      });
+
+      // Swatches
+      const swatchesEl = document.getElementById('pdp-swatches');
+      function renderSwatches() {
+        document.getElementById('pdp-selected-color').textContent = selectedColor;
+        swatchesEl.innerHTML = product.colors.map(c => {
+          const active = c.name === selectedColor;
+          return `<button type="button" data-color="${c.name}" aria-label="Select color ${c.name}" aria-pressed="${active}" class="w-[44px] h-[44px] rounded-full border-2 flex items-center justify-center ${active ? 'border-light-primary' : 'border-light-outline-variant'}"><span class="w-7 h-7 rounded-full border border-light-outline-variant" style="background-color:${c.hex};"></span></button>`;
+        }).join('');
+        swatchesEl.querySelectorAll('[data-color]').forEach(b => b.addEventListener('click', () => { selectedColor = b.dataset.color; renderSwatches(); }));
+      }
+      renderSwatches();
+
+      // Sizes
+      const sizesEl = document.getElementById('pdp-sizes');
+      function renderSizes() {
+        sizesEl.innerHTML = Object.keys(product.sizes).map(sz => {
+          const stock = product.sizes[sz];
+          const disabled = stock === 0;
+          const active = Number(sz) === selectedSize;
+          return `<button type="button" data-size="${sz}" ${disabled ? 'disabled aria-disabled="true" title="Out of stock"' : ''} class="min-h-[44px] rounded-md border font-mono text-mono-sm transition-colors ${disabled ? 'border-light-outline-variant bg-light-surface-container text-light-outline line-through opacity-50 cursor-not-allowed' : (active ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-on-surface')}">EU ${sz}</button>`;
+        }).join('');
+        sizesEl.querySelectorAll('[data-size]:not([disabled])').forEach(b => {
+          b.addEventListener('click', () => {
+            selectedSize = Number(b.dataset.size);
+            document.getElementById('pdp-error-msg').classList.add('hidden');
+            document.getElementById('pdp-size-status').textContent = `Selected EU ${selectedSize} (${product.sizes[selectedSize]} pairs in studio stock).`;
+            renderSizes();
+          });
+        });
+      }
+      renderSizes();
+
+      function handleAddToBag() {
+        if (!selectedSize) {
+          document.getElementById('pdp-error-msg').classList.remove('hidden');
+          return;
+        }
+        const existing = cart.find(i => i.id === product.id && i.color === selectedColor && i.size === selectedSize);
+        if (existing) existing.qty += 1;
+        else cart.push({ id: product.id, color: selectedColor, size: selectedSize, qty: 1 });
+        writeStorage('solevault_cart', cart);
+        updateCounts();
+        renderCart();
+        document.getElementById('cart-drawer').showModal();
+      }
+      document.getElementById('add-to-bag-btn').addEventListener('click', handleAddToBag);
+      document.getElementById('mobile-add-btn').addEventListener('click', handleAddToBag);
+
+      // Fav
+      const favBtn = document.getElementById('pdp-fav-btn');
+      function updateFav() {
+        const isFav = wishlist.includes(product.id);
+        favBtn.setAttribute('aria-pressed', String(isFav));
+        const icon = document.getElementById('pdp-fav-icon');
+        icon.style.fontVariationSettings = `'FILL' ${isFav ? 1 : 0}`;
+        icon.className = `material-symbols-outlined text-[20px] ${isFav ? 'text-light-primary' : 'text-light-on-surface'}`;
+      }
+      favBtn.addEventListener('click', () => {
+        if (wishlist.includes(product.id)) wishlist = wishlist.filter(x => x !== product.id);
+        else wishlist.push(product.id);
+        writeStorage('solevault_wishlist', wishlist);
+        updateFav();
+        updateCounts();
+      });
+      updateFav();
+
+      // Related
+      document.getElementById('related-grid').innerHTML = CATALOG.filter(p => p.id !== product.id).slice(0, 4).map(p => `
+        <a href="ProductDetail.html?id=${p.id}" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-3 flex flex-col justify-between gap-2 hover:border-light-on-surface">
+          <div class="aspect-square rounded-sm bg-light-surface-container-low overflow-hidden"><img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover"></div>
+          <div><p class="font-mono text-mono-sm text-light-on-surface-variant">${p.category}</p><h3 class="font-headline text-headline-sm text-light-on-surface">${p.name}</h3></div>
+          <span class="font-mono text-mono-md tabular-nums">$${p.price}</span>
+        </a>
+      `).join('');
+
+      // Size Guide
+      const sgDialog = document.getElementById('size-guide-dialog');
+      document.getElementById('open-size-guide').addEventListener('click', () => sgDialog.showModal());
+      document.getElementById('close-size-guide').addEventListener('click', () => sgDialog.close());
+
+      // Header counts, search, cart
+      function updateCounts() {
+        document.getElementById('header-wishlist-count').textContent = String(wishlist.length);
+        document.getElementById('header-cart-count').textContent = String(cart.reduce((s, i) => s + i.qty, 0));
+      }
+      const cartDrawer = document.getElementById('cart-drawer');
+      function renderCart() {
+        const cont = document.getElementById('cart-items-container');
+        const foot = document.getElementById('cart-footer');
+        if (!cart.length) {
+          cont.innerHTML = '<div class="py-16 text-center flex flex-col items-center gap-3"><p class="font-headline text-headline-sm">Your bag is empty</p><button type="button" id="c-cont" class="min-h-[44px] px-5 rounded-md border border-light-outline-variant font-label text-label-md">Continue Shopping</button></div>';
+          foot.setAttribute('hidden', '');
+          document.getElementById('c-cont').addEventListener('click', () => cartDrawer.close());
+          return;
+        }
+        foot.removeAttribute('hidden');
+        let sub = 0;
+        cont.innerHTML = cart.map((item, i) => {
+          const p = CATALOG.find(x => x.id === item.id) || CATALOG[0];
+          sub += p.price * item.qty;
+          return `<div class="flex gap-4 p-3 rounded-md border border-light-outline-variant"><img src="${p.img}" alt="${p.name}" class="w-16 h-16 rounded-sm object-cover"><div class="flex-1"><div class="flex justify-between"><p class="font-headline text-title-md">${p.name}</p><span class="font-mono text-mono-md tabular-nums">$${p.price * item.qty}</span></div><p class="font-mono text-mono-sm text-light-on-surface-variant">${item.color} · EU ${item.size}</p><div class="flex items-center justify-between mt-2"><div class="inline-flex border border-light-outline-variant rounded-md"><button type="button" data-dec="${i}" class="w-8 h-8">−</button><span class="px-2 font-mono text-mono-sm self-center">${item.qty}</span><button type="button" data-inc="${i}" class="w-8 h-8">+</button></div><button type="button" data-rm="${i}" class="font-label text-label-sm underline">Remove</button></div></div></div>`;
+        }).join('');
+        const ship = sub >= 250 ? 0 : 18;
+        document.getElementById('cart-subtotal').textContent = `$${sub}`;
+        document.getElementById('cart-shipping').textContent = ship === 0 ? 'Complimentary' : `$${ship}`;
+        document.getElementById('cart-total').textContent = `$${sub + ship}`;
+        cont.querySelectorAll('[data-dec]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.dec; if (cart[i].qty > 1) cart[i].qty--; else cart.splice(i, 1); writeStorage('solevault_cart', cart); updateCounts(); renderCart(); }));
+        cont.querySelectorAll('[data-inc]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.inc; cart[i].qty++; writeStorage('solevault_cart', cart); updateCounts(); renderCart(); }));
+        cont.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => { cart.splice(+b.dataset.rm, 1); writeStorage('solevault_cart', cart); updateCounts(); renderCart(); }));
+      }
+      document.getElementById('open-cart-btn').addEventListener('click', () => { renderCart(); cartDrawer.showModal(); });
+      document.getElementById('close-cart-btn').addEventListener('click', () => cartDrawer.close());
+
+      const searchDialog = document.getElementById('search-dialog');
+      document.getElementById('open-search-btn').addEventListener('click', () => { searchDialog.showModal(); document.getElementById('search-input').focus(); });
+      document.getElementById('close-search-btn').addEventListener('click', () => searchDialog.close());
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        const q = e.target.value.toLowerCase();
+        document.getElementById('search-results').innerHTML = CATALOG.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)).map(p => `<a href="ProductDetail.html?id=${p.id}" class="flex items-center justify-between p-2 rounded-md hover:bg-light-surface-container-low"><span class="font-headline text-title-md">${p.name}</span><span class="font-mono text-mono-md">$${p.price}</span></a>`).join('');
+      });
+
+      updateCounts();
+    })();
+  </script>
+
+
+</body></html>

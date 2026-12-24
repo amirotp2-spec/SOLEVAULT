@@ -1,0 +1,399 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Checkout — SOLEVAULT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="40c74d5a8310cbff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cobalt-accent': '#1A4BFF',
+        'light-primary': '#0035D0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A4BFF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4858AA',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE1FF',
+        'light-on-secondary-container': '#142779',
+        'light-tertiary': '#8F2300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBD1',
+        'light-on-tertiary-container': '#601400',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#EAE6DF',
+        'light-on-surface-variant': '#474743',
+        'light-outline': '#787773',
+        'light-outline-variant': '#D8D4CC',
+        'light-inverse-surface': '#1C1C19',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#BAC3FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#BAC3FF',
+        'dark-on-primary': '#00218D',
+        'dark-primary-container': '#1A4BFF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BAC3FF',
+        'dark-on-secondary': '#142779',
+        'dark-secondary-container': '#2F3F91',
+        'dark-on-secondary-container': '#DEE1FF',
+        'dark-tertiary': '#FFB5A0',
+        'dark-on-tertiary': '#601400',
+        'dark-tertiary-container': '#872100',
+        'dark-on-tertiary-container': '#FFD7CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#31302D',
+        'dark-on-surface-variant': '#C8C6C2',
+        'dark-outline': '#92918C',
+        'dark-outline-variant': '#474743',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#0D45FA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Clearly Labeled Demo Notice -->
+    <div class="bg-light-secondary-container text-light-on-secondary-container px-4 py-2 text-center border-b border-light-outline-variant">
+      <p class="font-mono text-mono-sm">DEMO CHECKOUT · NO PAYMENT PROVIDER CONNECTED · NO REAL CHARGES ARE MADE</p>
+    </div>
+
+    <!-- Focused Task Flow Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="../shop/Shop.html" class="min-h-[44px] inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface hover:text-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Shop</span>
+        </a>
+        <a href="../home/Home.html" class="font-headline text-headline-sm text-light-on-surface">SOLEVAULT</a>
+        <span class="px-3 py-1 rounded-full border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">DEMO FLOW</span>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+      <!-- Step Indicator -->
+      <ol aria-label="Checkout steps" class="grid grid-cols-3 gap-3 mb-8 pb-6 border-b border-light-outline-variant">
+        <li id="step-tab-1" class="flex items-center gap-2 font-label text-label-md text-light-primary">
+          <span class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center font-mono text-mono-sm">1</span>
+          <span>Contact</span>
+        </li>
+        <li id="step-tab-2" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+          <span class="w-7 h-7 rounded-full border border-light-outline-variant inline-flex items-center justify-center font-mono text-mono-sm">2</span>
+          <span>Delivery</span>
+        </li>
+        <li id="step-tab-3" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+          <span class="w-7 h-7 rounded-full border border-light-outline-variant inline-flex items-center justify-center font-mono text-mono-sm">3</span>
+          <span>Review</span>
+        </li>
+      </ol>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <!-- Form Steps -->
+        <div class="lg:col-span-7">
+          <!-- Step 1: Contact -->
+          <section id="step-1" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-5">
+            <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Contact Information</h1>
+            <div class="flex flex-col gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md">Email address *</span>
+                <input id="ck-email" type="email" required placeholder="elena@solevault.studio" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                <span id="err-email" class="hidden font-body text-body-sm text-light-error" role="alert">Enter a valid email address.</span>
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md">First name *</span>
+                  <input id="ck-first" type="text" required placeholder="Elena" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                  <span id="err-first" class="hidden font-body text-body-sm text-light-error" role="alert">First name is required.</span>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md">Last name *</span>
+                  <input id="ck-last" type="text" required placeholder="Vance" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                  <span id="err-last" class="hidden font-body text-body-sm text-light-error" role="alert">Last name is required.</span>
+                </label>
+              </div>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md">Phone (for courier updates)</span>
+                <input id="ck-phone" type="tel" inputmode="tel" placeholder="+1 415 555 0148" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+              </label>
+            </div>
+            <button id="to-step-2" type="button" class="min-h-[44px] px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container self-start">
+              Continue to Delivery
+            </button>
+          </section>
+
+          <!-- Step 2: Delivery -->
+          <section id="step-2" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Delivery Address</h2>
+            <div class="flex flex-col gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md">Street address *</span>
+                <input id="ck-addr" type="text" required placeholder="420 Mercer Street, Apt 4B" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                <span id="err-addr" class="hidden font-body text-body-sm text-light-error" role="alert">Street address is required.</span>
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md">City *</span>
+                  <input id="ck-city" type="text" required placeholder="New York" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                  <span id="err-city" class="hidden font-body text-body-sm text-light-error" role="alert">City is required.</span>
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md">Postal code *</span>
+                  <input id="ck-zip" type="text" required placeholder="10013" class="min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container">
+                  <span id="err-zip" class="hidden font-body text-body-sm text-light-error" role="alert">Postal code is required.</span>
+                </label>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button id="back-to-1" type="button" class="min-h-[44px] px-5 py-2.5 rounded-md border border-light-outline-variant font-label text-label-md">Back to Contact</button>
+              <button id="to-step-3" type="button" class="min-h-[44px] px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Continue to Review</button>
+            </div>
+          </section>
+
+          <!-- Step 3: Review (Demo Checkout) -->
+          <section id="step-3" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Review Demo Order</h2>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-2">
+              <p class="font-mono text-mono-sm text-light-primary uppercase">DEMO ENVIRONMENT NOTICE</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                No payment processor is connected in this prototype. Submitting below records a local demo summary only—no payment is charged or processed.
+              </p>
+            </div>
+            <div id="review-summary" class="rounded-md border border-light-outline-variant p-4 flex flex-col gap-2 font-body text-body-md"></div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button id="back-to-2" type="button" class="min-h-[44px] px-5 py-2.5 rounded-md border border-light-outline-variant font-label text-label-md">Back to Delivery</button>
+              <button id="submit-demo-btn" type="button" class="min-h-[44px] px-6 py-3 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+                Simulate Demo Order (No Charge)
+              </button>
+            </div>
+            <div id="demo-confirmation" hidden class="rounded-md border border-light-primary bg-light-secondary-container text-light-on-secondary-container p-4 flex flex-col gap-1">
+              <p class="font-headline text-title-md">Demo Simulation Recorded (No Payment Occurred)</p>
+              <p class="font-body text-body-sm">Your entered details were validated locally. Connect a live payment gateway before accepting real orders.</p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Order Summary Sidebar -->
+        <aside aria-label="Order summary" class="lg:col-span-5 rounded-md border border-light-outline-variant bg-light-surface-container-low p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface border-b border-light-outline-variant pb-3">Order Summary</h2>
+          <div id="summary-items" class="flex flex-col gap-3"></div>
+          <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+            <div class="flex justify-between"><span class="text-body-md text-light-on-surface-variant">Subtotal</span><span id="sum-subtotal" class="font-mono text-mono-md tabular-nums">$0</span></div>
+            <div class="flex justify-between"><span class="text-body-md text-light-on-surface-variant">Express Shipping</span><span id="sum-shipping" class="font-mono text-mono-md tabular-nums">$18</span></div>
+            <div class="flex justify-between pt-2 border-t border-light-outline-variant"><span class="font-label text-label-lg">Total (USD)</span><span id="sum-total" class="font-mono text-mono-md tabular-nums">$0</span></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="29c88e1e67e0cb47===../../images/shoe_vectra_side.jpg|||4667e52582eb693c===../../images/shoe_kinetix_run.jpg|||416e22bf717c27a4===../../images/shoe_monolith_boot.jpg|||48ec753f0d904c55===../../images/shoe_cobalt_runner.jpg|||0661a1ecbfbfdb6a===../../images/shoe_solaris_casual.jpg">
+    (function () {
+      const CATALOG = [
+        { id: 'SV-001', name: 'Vectra Low 01', price: 295, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAbjL0Tnu6gwSQYzsgtV1dJ6yiEDiwhlPn1ig_a-zW12_pt9Hjj5-y_Qzuue8a1exXO4j820ETWy8wvPrli0zmE8IslVMBEu4BXNul7SPTBsLm9_rc3-rVoqy0LfpxGeeKy7UOAOFYqhmhgBTYjAr2oeltTETrJrjeOzlaxJgJc8DQWfpxAUkhNrsZpWgmcyeRGJqQF5ofEj7rChy937Ij9cce6VgHEpPiFZL_r6YXFweKK7gGVoQBP9qc' },
+        { id: 'SV-002', name: 'Kinetix Carbon Run', price: 340, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCVs9BcbGj8l53594ZOa6SbQWnguegsdRDLkfuodnVN-vgAXP1tMaKr3GdzbQDS3kjKfOzgSpBGF-vdIXkmoy8-DxjRsM8pNhv9O9jcZAGiC_j7YGPQlA02ennI6GhAYy_sNDMDdm4tEnpgZWanxuRhslO802XdlQ4zYHVB0Knnjtbfa6n1rxRLw-knbk2599DGNEjE1pCgizoK2rJ0SrbFEqhKwY98JhlNMDf0ARZU4MaR2iYKkMmuAA' },
+        { id: 'SV-003', name: 'Monolith Chelsea', price: 460, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBBvGhWt7XxZmH2XjXWEpl4oacWkwptAlM6_nvPO-o86uJELQVDcg8b1vTDHDdfVP0Huw6jU28nMLe5nxixoAg5IQhjO9osjtgoG6bXjIvCS97nU3npWrphjhcZLsv3E6hVs3SMySeYwHmgh6xBrP2XauaiukY-JgDZTzbH3yGeR54CBmJtHGJrw3G6LJLcOPPRs1MFizITGSYWrgw3qVtAVpYmTlVM2momXZ7grgYS1OP16woTkSInTebE' },
+        { id: 'SV-004', name: 'Cobalt Aero Runner', price: 315, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB9nKS2THtUJv93LXx1IiCxCM4WPBE0WL9K212_OuF4PaPBhMgri9aeUHPZriW4VRbjJ3tKhPSF0EMTl4BZgLKRHVuumMbhW-PraWAPoeTBZIrTtrUm4-Kk4DtUpOLH2Qjc7qHGs58ZXALKLvTdgGfyu6Zb2XtD11dG1YRHeK0v-8gqghcneJF2MW-wFc5Y4SQVAf3oxY4UPyZDV1og1rI9NYFbjs2M1896iRyJgLKJecCoYEW9gKHw5JMiHA' },
+        { id: 'SV-005', name: 'Solaris Court Suede', price: 245, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCE-ztHHZTEmR3GuGfZHMQ-dilGPJchqrsTnCCkaq-RiuVR9Joy4xDS5mzmHzVZjQgg3KrMl2CRArDymTDD6UY0xGf4DP1eJoFjDLF_90CR1LXJcNaycUE6139YTiQldE_btkvJWun2fIuRPzjV05FVutYw-uCy2BsC0qjlN5De5u8gR80eZBtGiwueLHuzZL0sPYBeVyHYWsUCMHCHQ230YogXJYwiGD4Z-G5l_Jhio1P_iyUWs1KqCpHhl8w' }
+      ];
+
+      function readStorage(k, f) { try { const r = window.localStorage.getItem(k); return r ? JSON.parse(r) : f; } catch (e) { return f; } }
+      function writeStorage(k, v) { try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+      const cart = readStorage('solevault_cart', [{ id: 'SV-001', color: 'Chalk Ivory', size: 42, qty: 1 }]);
+      const formState = readStorage('solevault_checkout_form', { email: '', first: '', last: '', phone: '', addr: '', city: '', zip: '' });
+
+      const fields = ['email', 'first', 'last', 'phone', 'addr', 'city', 'zip'];
+      fields.forEach(f => {
+        const el = document.getElementById('ck-' + f);
+        if (el) {
+          el.value = formState[f] || '';
+          el.addEventListener('input', () => {
+            formState[f] = el.value;
+            writeStorage('solevault_checkout_form', formState);
+          });
+        }
+      });
+
+      function renderSummary() {
+        const cont = document.getElementById('summary-items');
+        if (!cart.length) {
+          cont.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant">Your bag is currently empty.</p>';
+          return;
+        }
+        let sub = 0;
+        cont.innerHTML = cart.map(item => {
+          const p = CATALOG.find(x => x.id === item.id) || CATALOG[0];
+          sub += p.price * item.qty;
+          return `<div class="flex items-center justify-between gap-3"><div class="flex items-center gap-3"><img src="${p.img}" alt="${p.name}" class="w-12 h-12 rounded-sm object-cover bg-light-surface"><div><p class="font-headline text-title-md">${p.name}</p><p class="font-mono text-mono-sm text-light-on-surface-variant">${item.color} · EU ${item.size} × ${item.qty}</p></div></div><span class="font-mono text-mono-md tabular-nums">$${p.price * item.qty}</span></div>`;
+        }).join('');
+        const ship = sub >= 250 ? 0 : 18;
+        document.getElementById('sum-subtotal').textContent = `$${sub}`;
+        document.getElementById('sum-shipping').textContent = ship === 0 ? 'Complimentary' : `$${ship}`;
+        document.getElementById('sum-total').textContent = `$${sub + ship}`;
+      }
+      renderSummary();
+
+      function showStep(n) {
+        [1, 2, 3].forEach(i => {
+          const sec = document.getElementById('step-' + i);
+          const tab = document.getElementById('step-tab-' + i);
+          if (i === n) {
+            sec.removeAttribute('hidden');
+            tab.className = 'flex items-center gap-2 font-label text-label-md text-light-primary';
+          } else {
+            sec.setAttribute('hidden', '');
+            tab.className = 'flex items-center gap-2 font-label text-label-md text-light-on-surface-variant';
+          }
+        });
+      }
+
+      function validate(ids) {
+        let ok = true;
+        ids.forEach(id => {
+          const inp = document.getElementById('ck-' + id);
+          const err = document.getElementById('err-' + id);
+          const valid = id === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inp.value.trim()) : inp.value.trim().length > 0;
+          if (!valid) {
+            ok = false;
+            inp.setAttribute('aria-invalid', 'true');
+            err.classList.remove('hidden');
+          } else {
+            inp.removeAttribute('aria-invalid');
+            err.classList.add('hidden');
+          }
+        });
+        return ok;
+      }
+
+      document.getElementById('to-step-2').addEventListener('click', () => {
+        if (validate(['email', 'first', 'last'])) showStep(2);
+      });
+      document.getElementById('back-to-1').addEventListener('click', () => showStep(1));
+      document.getElementById('to-step-3').addEventListener('click', () => {
+        if (validate(['addr', 'city', 'zip'])) {
+          document.getElementById('review-summary').innerHTML = `
+            <p><strong>Contact:</strong> ${formState.first} ${formState.last} (${formState.email})</p>
+            <p><strong>Ship to:</strong> ${formState.addr}, ${formState.city} ${formState.zip}</p>
+          `;
+          showStep(3);
+        }
+      });
+      document.getElementById('back-to-2').addEventListener('click', () => showStep(2));
+      document.getElementById('submit-demo-btn').addEventListener('click', () => {
+        document.getElementById('demo-confirmation').removeAttribute('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
