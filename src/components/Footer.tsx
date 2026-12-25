@@ -34,7 +34,7 @@ export const Footer: React.FC = () => {
           <span className="font-mono text-mono-sm text-light-on-surface uppercase mb-1">Client Support</span>
           <button
             type="button"
-            onClick={() => navigate({ page: 'support' })
+            onClick={() => navigate({ page: 'support' })}
             className="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface py-1 cursor-pointer transition-colors"
           >
             Contact Support
