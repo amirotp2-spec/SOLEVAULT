@@ -15,6 +15,7 @@ import { ShopView } from './views/ShopView';
 import { ProductDetailView } from './views/ProductDetailView';
 import { WishlistView } from './views/WishlistView';
 import { CheckoutView } from './views/CheckoutView';
+import { SupportView } from './views/SupportView';
 
 const AppShell: React.FC = () => {
   const { route } = useStore();
@@ -35,6 +36,7 @@ const AppShell: React.FC = () => {
       {route.page === 'shop' && <ShopView />}
       {route.page === 'product' && <ProductDetailView productId={route.id} />}
       {route.page === 'wishlist' && <WishlistView />}
+      {route.page === 'support' && <SupportView />}
       <Footer />
       <SearchDialog />
       <CartDrawer />
