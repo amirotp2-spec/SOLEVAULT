@@ -7,7 +7,7 @@ const API=(import.meta.env.VITE_SUPPORT_API_URL||'').replace(/\/$/,'');
 const stamp=(v:string)=>new Date(v).toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short'});
 async function call<T>(path:string,init:RequestInit={}):Promise<T>{
  if(!API)throw new Error('Support is temporarily unavailable. Please try again later.');
- const response=await fetch(API+path,{...init,headers:{'Content-Type':'application/json',...(init.headers||{})}});
+ const headers=new Headers(init.headers);if(!headers.has('Content-Type'))headers.set('Content-Type','application/json');const response=await fetch(API+path,{...init,headers});
  const data=await response.json().catch(()=>({}));
  if(!response.ok)throw new Error(data.error||'Request failed.');
  return data as T;
