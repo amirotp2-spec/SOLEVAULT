@@ -69,6 +69,7 @@ function parseHashToRoute(hash: string): RouteView {
   }
   if (pathPart === 'wishlist') return { page: 'wishlist' };
   if (pathPart === 'checkout') return { page: 'checkout' };
+  if (pathPart === 'support') return { page: 'support' };
   if (pathPart === 'collections') return { page: 'home', anchor: 'collections' };
   return { page: 'home' };
 }
@@ -91,6 +92,8 @@ function routeToHash(route: RouteView): string {
       return '#/wishlist';
     case 'checkout':
       return '#/checkout';
+    case 'support':
+      return '#/support';
   }
 }
 
