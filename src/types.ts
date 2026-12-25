@@ -59,4 +59,5 @@ export type RouteView =
   | { page: 'shop'; category?: ProductCategory; collection?: ProductCollection; sort?: SortOption }
   | { page: 'product'; id: string }
   | { page: 'wishlist' }
-  | { page: 'checkout' };
+  | { page: 'checkout' }
+  | { page: 'support' };
